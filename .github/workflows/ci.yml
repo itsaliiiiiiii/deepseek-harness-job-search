@@ -1,0 +1,24 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Syntax-check every plugin entry point
+        run: |
+          node --check plugins/career-studio/src/index.js
+          node --check plugins/career-studio/lib/client.js
+          node --check plugins/job-radar/src/index.js
+          node --check plugins/job-radar/lib/client.js
+      - name: Check package manifests
+        run: |
+          node -e "for (const p of ['package.json','plugins/career-studio/package.json','plugins/job-radar/package.json']) JSON.parse(require('fs').readFileSync(p,'utf8'))"

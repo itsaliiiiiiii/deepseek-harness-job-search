@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Job radar",
+    "description": "Paste a job-site address into the “Veille emploi” panel: DeepSeek reads your CVs (CV_FR / CV_EN), explores the site’s public pages and scores every offer against your profile. Filter by recency (24 h, 7 days, 30 days), new offers and minimum score, then send one to “Candidatures”. Each search runs a web-enabled agent and takes a few minutes; pages behind an account are not bypassed. Results are stored in .job-radar.",
+    "detail": "docs/DETAIL.md"
+  }
+}

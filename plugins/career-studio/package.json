@@ -1,0 +1,60 @@
+{
+  "name": "@ali/dsh-career-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Career studio for DeepSeek Harness: track job offers, tailor a CV and cover letter, and refresh offer status",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "default": "./src/index.js"
+    },
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check src/index.js && node --check lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ],
+      "platform": "web"
+    }
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "career",
+    "cv",
+    "cover-letter",
+    "latex"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsaliiiiiiii/deepseek-harness-job-search.git"
+  },
+  "homepage": "https://github.com/itsaliiiiiiii/deepseek-harness-job-search#readme",
+  "bugs": {
+    "url": "https://github.com/itsaliiiiiiii/deepseek-harness-job-search/issues"
+  }
+}

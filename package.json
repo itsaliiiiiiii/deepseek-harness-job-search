@@ -1,0 +1,24 @@
+{
+  "name": "deepseek-harness-job-search",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Job-search plugins for DeepSeek Harness: Career Studio and Job Radar",
+  "type": "module",
+  "scripts": {
+    "check": "pnpm -r --workspace-concurrency=1 run check",
+    "check:node": "node --check plugins/career-studio/src/index.js && node --check plugins/career-studio/lib/client.js && node --check plugins/job-radar/src/index.js && node --check plugins/job-radar/lib/client.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsaliiiiiiii/deepseek-harness-job-search.git"
+  },
+  "homepage": "https://github.com/itsaliiiiiiii/deepseek-harness-job-search#readme",
+  "bugs": {
+    "url": "https://github.com/itsaliiiiiiii/deepseek-harness-job-search/issues"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

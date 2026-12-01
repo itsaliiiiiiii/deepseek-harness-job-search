@@ -1,0 +1,66 @@
+{
+  "name": "@ali/dsh-job-radar",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Job radar for DeepSeek Harness: paste a job-site URL, DeepSeek reads your CVs, finds current offers and scores every match",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": {
+      "default": "./src/index.js"
+    },
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node --check src/index.js && node --check lib/client.js"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "jobs",
+    "job-search",
+    "cv",
+    "radar"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itsaliiiiiiii/deepseek-harness-job-search.git"
+  },
+  "homepage": "https://github.com/itsaliiiiiiii/deepseek-harness-job-search#readme",
+  "bugs": {
+    "url": "https://github.com/itsaliiiiiiii/deepseek-harness-job-search/issues"
+  }
+}

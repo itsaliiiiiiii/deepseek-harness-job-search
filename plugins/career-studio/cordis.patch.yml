@@ -1,0 +1,15 @@
+# @ali/dsh-career-studio bundle patch.
+#
+# `root` is the folder that holds your CV_FR/ and CV_EN/ directories. Offers and
+# generated application folders are written under <root>/Applications.
+# When omitted, the plugin falls back to the process working directory, so you
+# should normally set it explicitly to an absolute path, for example:
+#
+#   config:
+#     root: "/home/you/job-search"
+#     maxRunMinutes: 15
+- insert:
+    - id: career-studio
+      name: "@ali/dsh-career-studio"
+      config:
+        maxRunMinutes: 15

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Veille emploi",
+    "description": "Colle l’adresse d’un site d’emploi dans le panneau « Veille emploi » : DeepSeek lit tes CV (CV_FR / CV_EN), explore les pages publiques du site et note chaque offre selon ton profil. Tu peux filtrer par période (24 h, 7 jours, 30 jours), les nouvelles offres et le score minimum, puis envoyer une offre vers « Candidatures ». Chaque recherche lance un agent avec accès web et prend quelques minutes ; les pages derrière un compte ne sont pas contournées. Résultats stockés dans .job-radar.",
+    "detail": "docs/DETAIL.fr.md"
+  }
+}

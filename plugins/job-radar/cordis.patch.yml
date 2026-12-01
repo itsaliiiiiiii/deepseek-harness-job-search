@@ -1,0 +1,17 @@
+# @ali/dsh-job-radar bundle patch.
+#
+# `root` holds your CV_FR/ and CV_EN/ directories; searches and results live in
+# <root>/.job-radar. When omitted, the plugin falls back to the process working
+# directory, so you should normally set it explicitly to an absolute path, for
+# example:
+#
+#   config:
+#     root: "/home/you/job-search"
+#     maxRunMinutes: 10
+#     maxOffers: 12
+- insert:
+    - id: job-radar
+      name: "@ali/dsh-job-radar"
+      config:
+        maxRunMinutes: 10
+        maxOffers: 12

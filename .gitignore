@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Runtime data written by the plugins when `root` points inside the repo
+.career-studio/
+.job-radar/
+Applications/
+
+# Locally vendored LaTeX engine (download it instead, see README)
+bin/tectonic
+bin/*.dmg
+bin/*.zip
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs and env files
+*.log
+npm-debug.log*
+.env
+.env.*
+!.env.example
